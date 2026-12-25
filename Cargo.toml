@@ -24,28 +24,28 @@ resolver = "2"
 
 [workspace.dependencies.wgpu]
 package = "wgpu"
-git = "https://github.com/gfx-rs/wgpu.git"
-rev = "1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321"
+git = "https://github.com/cthulhu666/wgpu"
+branch = "loam/1a3a4cc"
 
 [workspace.dependencies.wgc]
 package = "wgpu-core"
-git = "https://github.com/gfx-rs/wgpu.git"
-rev = "1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321"
+git = "https://github.com/cthulhu666/wgpu"
+branch = "loam/1a3a4cc"
 
 [workspace.dependencies.wgt]
 package = "wgpu-types"
-git = "https://github.com/gfx-rs/wgpu.git"
-rev = "1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321"
+git = "https://github.com/cthulhu666/wgpu"
+branch = "loam/1a3a4cc"
 
 [workspace.dependencies.hal]
 package = "wgpu-hal"
-git = "https://github.com/gfx-rs/wgpu.git"
-rev = "1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321"
+git = "https://github.com/cthulhu666/wgpu"
+branch = "loam/1a3a4cc"
 
 [workspace.dependencies.naga]
 package = "naga"
-git = "https://github.com/gfx-rs/wgpu.git"
-rev = "1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321"
+git = "https://github.com/cthulhu666/wgpu"
+branch = "loam/1a3a4cc"
 
 [lib]
 crate-type = ["cdylib", "rlib", "staticlib"]
