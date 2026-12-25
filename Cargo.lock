@@ -574,7 +574,7 @@ checksum = "68354c5c6bd36d73ff3feceb05efa59b6acb7626617f4962be322a825e61f79a"
 [[package]]
 name = "naga"
 version = "30.0.0"
-source = "git+https://github.com/gfx-rs/wgpu.git?rev=1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321#1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321"
+source = "git+https://github.com/cthulhu666/wgpu?branch=loam%2F1a3a4cc#08daae78dd051b312ad3ce0bd2b1b8f5ed472652"
 dependencies = [
  "arrayvec",
  "bit-set",
@@ -602,7 +602,7 @@ dependencies = [
 [[package]]
 name = "naga-types"
 version = "30.0.0"
-source = "git+https://github.com/gfx-rs/wgpu.git?rev=1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321#1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321"
+source = "git+https://github.com/cthulhu666/wgpu?branch=loam%2F1a3a4cc#08daae78dd051b312ad3ce0bd2b1b8f5ed472652"
 dependencies = [
  "hashbrown 0.17.1",
  "indexmap",
@@ -1179,7 +1179,7 @@ dependencies = [
 [[package]]
 name = "wgpu-core"
 version = "30.0.0"
-source = "git+https://github.com/gfx-rs/wgpu.git?rev=1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321#1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321"
+source = "git+https://github.com/cthulhu666/wgpu?branch=loam%2F1a3a4cc#08daae78dd051b312ad3ce0bd2b1b8f5ed472652"
 dependencies = [
  "arrayvec",
  "bit-set",
@@ -1215,7 +1215,7 @@ dependencies = [
 [[package]]
 name = "wgpu-core-deps-apple"
 version = "30.0.0"
-source = "git+https://github.com/gfx-rs/wgpu.git?rev=1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321#1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321"
+source = "git+https://github.com/cthulhu666/wgpu?branch=loam%2F1a3a4cc#08daae78dd051b312ad3ce0bd2b1b8f5ed472652"
 dependencies = [
  "wgpu-hal",
 ]
@@ -1223,7 +1223,7 @@ dependencies = [
 [[package]]
 name = "wgpu-core-deps-emscripten"
 version = "30.0.0"
-source = "git+https://github.com/gfx-rs/wgpu.git?rev=1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321#1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321"
+source = "git+https://github.com/cthulhu666/wgpu?branch=loam%2F1a3a4cc#08daae78dd051b312ad3ce0bd2b1b8f5ed472652"
 dependencies = [
  "wgpu-hal",
 ]
@@ -1231,7 +1231,7 @@ dependencies = [
 [[package]]
 name = "wgpu-core-deps-linux-android-bsd"
 version = "30.0.0"
-source = "git+https://github.com/gfx-rs/wgpu.git?rev=1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321#1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321"
+source = "git+https://github.com/cthulhu666/wgpu?branch=loam%2F1a3a4cc#08daae78dd051b312ad3ce0bd2b1b8f5ed472652"
 dependencies = [
  "wgpu-hal",
 ]
@@ -1239,7 +1239,7 @@ dependencies = [
 [[package]]
 name = "wgpu-core-deps-windows"
 version = "30.0.0"
-source = "git+https://github.com/gfx-rs/wgpu.git?rev=1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321#1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321"
+source = "git+https://github.com/cthulhu666/wgpu?branch=loam%2F1a3a4cc#08daae78dd051b312ad3ce0bd2b1b8f5ed472652"
 dependencies = [
  "wgpu-hal",
 ]
@@ -1247,7 +1247,7 @@ dependencies = [
 [[package]]
 name = "wgpu-hal"
 version = "30.0.0"
-source = "git+https://github.com/gfx-rs/wgpu.git?rev=1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321#1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321"
+source = "git+https://github.com/cthulhu666/wgpu?branch=loam%2F1a3a4cc#08daae78dd051b312ad3ce0bd2b1b8f5ed472652"
 dependencies = [
  "android_system_properties",
  "arrayvec",
@@ -1304,7 +1304,7 @@ dependencies = [
 [[package]]
 name = "wgpu-naga-bridge"
 version = "30.0.0"
-source = "git+https://github.com/gfx-rs/wgpu.git?rev=1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321#1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321"
+source = "git+https://github.com/cthulhu666/wgpu?branch=loam%2F1a3a4cc#08daae78dd051b312ad3ce0bd2b1b8f5ed472652"
 dependencies = [
  "naga",
  "wgpu-types",
@@ -1332,7 +1332,7 @@ dependencies = [
 [[package]]
 name = "wgpu-types"
 version = "30.0.0"
-source = "git+https://github.com/gfx-rs/wgpu.git?rev=1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321#1a3a4cc27d8082dfd07beaf76dcf3dfb78dda321"
+source = "git+https://github.com/cthulhu666/wgpu?branch=loam%2F1a3a4cc#08daae78dd051b312ad3ce0bd2b1b8f5ed472652"
 dependencies = [
  "bitflags",
  "bytemuck",
