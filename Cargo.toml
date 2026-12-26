@@ -25,27 +25,27 @@ resolver = "2"
 [workspace.dependencies.wgpu]
 package = "wgpu"
 git = "https://github.com/cthulhu666/wgpu"
-branch = "loam/1a3a4cc"
+tag = "loam-v30.0.0-1"
 
 [workspace.dependencies.wgc]
 package = "wgpu-core"
 git = "https://github.com/cthulhu666/wgpu"
-branch = "loam/1a3a4cc"
+tag = "loam-v30.0.0-1"
 
 [workspace.dependencies.wgt]
 package = "wgpu-types"
 git = "https://github.com/cthulhu666/wgpu"
-branch = "loam/1a3a4cc"
+tag = "loam-v30.0.0-1"
 
 [workspace.dependencies.hal]
 package = "wgpu-hal"
 git = "https://github.com/cthulhu666/wgpu"
-branch = "loam/1a3a4cc"
+tag = "loam-v30.0.0-1"
 
 [workspace.dependencies.naga]
 package = "naga"
 git = "https://github.com/cthulhu666/wgpu"
-branch = "loam/1a3a4cc"
+tag = "loam-v30.0.0-1"
 
 [lib]
 crate-type = ["cdylib", "rlib", "staticlib"]
