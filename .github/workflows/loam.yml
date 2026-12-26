@@ -112,7 +112,8 @@ jobs:
       # Same recipe as upstream's cd.yml: copy the tree in, install rustup, make package.
       - name: Build
         run: |
-          RUST_VERSION=$(sed -n 's/^channel *= *"\(.*\)"/\1/p' rust-toolchain.toml)
+          # Exported, or `docker create -e RUST_VERSION` passes nothing in.
+          export RUST_VERSION=$(sed -n 's/^channel *= *"\(.*\)"/\1/p' rust-toolchain.toml)
           test -n "$RUST_VERSION"
           CID=$(docker create -t -w /tmp/wgpu-native -v "$PWD:/tmp/src:ro" \
             -e TARGET -e ARCHIVE_NAME -e WGPU_NATIVE_VERSION -e RUST_VERSION \
